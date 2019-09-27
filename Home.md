@@ -1,1 +1,1 @@
-![Uploading image.jpg ](image.jpg)
+![Uploading image.jpg ]()
