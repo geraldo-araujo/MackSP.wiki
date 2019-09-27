@@ -1,1 +1,1 @@
-![Uploading chellocat.jpg ... ]()
+![Uploading chellocat.jpg ]()
